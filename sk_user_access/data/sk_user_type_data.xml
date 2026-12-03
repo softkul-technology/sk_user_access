@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+
+    <record id="sk_employee_access" model="sk.user.type">
+        <field name="name">Employee</field>
+        <field name="description">This user has only user level privileges</field>
+    </record>
+
+    <record id="sk_line_manager_access" model="sk.user.type">
+        <field name="name">Line Manager</field>
+        <field name="description">This user has Line Manager level privileges</field>
+    </record>
+
+    <record id="sk_program_manager_access" model="sk.user.type">
+        <field name="name">Program Manager</field>
+        <field name="description">This user has Program Manager level privileges</field>
+    </record>
+
+    <record id="sk_hr_manager_access" model="sk.user.type">
+        <field name="name">HR Manager</field>
+        <field name="description">This user has HR Manager level privileges</field>
+    </record>
+
+    <record id="sk_hr_officer_access" model="sk.user.type">
+        <field name="name">HR Officer</field>
+        <field name="description">This user has HR Officer level privileges</field>
+    </record>
+
+    <record id="sk_finance_manager_access" model="sk.user.type">
+        <field name="name">Finance Manager</field>
+        <field name="description">This user has Finance Manager level privileges</field>
+    </record>
+
+    <record id="sk_finance_reviewer_access" model="sk.user.type">
+        <field name="name">Finance Reviewer</field>
+        <field name="description">This user has Finance Reviewer level privileges</field>
+    </record>
+
+    <record id="sk_asset_manager_access" model="sk.user.type">
+        <field name="name">Asset Manager</field>
+        <field name="description">This user has Asset Manager level privileges</field>
+    </record>
+
+    <record id="sk_admin_access" model="sk.user.type">
+        <field name="name">Admin</field>
+        <field name="description">This user has Administrator level privileges</field>
+    </record>
+
+</odoo>

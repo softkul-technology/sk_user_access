@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <menuitem id="sk_user_access_menu"
+              name="Roles"
+              parent="base.menu_users"
+              action="sk_user_access_action"
+              groups="base.group_system"
+              sequence="20"/>
+
+    <menuitem id="sk_user_type_menu"
+              name="Role Types"
+              parent="base.menu_users"
+              action="sk_user_type_action"
+              groups="base.group_system"
+              sequence="21"/>
+
+</odoo>

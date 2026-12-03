@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="sk_user_type_view_list" model="ir.ui.view">
+        <field name="name">sk.user.type.view.list</field>
+        <field name="model">sk.user.type</field>
+        <field name="arch" type="xml">
+            <list string="Role Types" editable="bottom">
+                <field name="name"/>
+                <field name="description"/>
+                <field name="company_id" groups="base.group_multi_company" optional="hide"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="sk_user_type_view_search" model="ir.ui.view">
+        <field name="name">sk.user.type.view.search</field>
+        <field name="model">sk.user.type</field>
+        <field name="arch" type="xml">
+            <search string="Role Types">
+                <field name="name"/>
+                <field name="description"/>
+            </search>
+        </field>
+    </record>
+
+    <record id="sk_user_type_action" model="ir.actions.act_window">
+        <field name="name">Role Types</field>
+        <field name="res_model">sk.user.type</field>
+        <field name="view_mode">list</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Create a role type</p>
+            <p>Role types are the labels of your roles, e.g. Employee, HR Manager or Admin.</p>
+        </field>
+    </record>
+
+</odoo>

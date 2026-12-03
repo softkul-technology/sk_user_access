@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="view_users_form" model="ir.ui.view">
+        <field name="name">res.users.form.inherit.sk.user.access</field>
+        <field name="model">res.users</field>
+        <field name="inherit_id" ref="base.view_users_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//h5[@name='h5_phone']" position="after">
+                <h5 name="h5_sk_user_role" class="d-flex align-items-baseline mb-0" invisible="share">
+                    <i class="fa fa-fw fa-id-badge me-1 text-primary" title="User Role"/>
+                    <field name="res_user_access" placeholder="User Role" class="w-75"
+                           options="{'no_create': True, 'no_open': True}"/>
+                </h5>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="view_users_tree" model="ir.ui.view">
+        <field name="name">res.users.list.inherit.sk.user.access</field>
+        <field name="model">res.users</field>
+        <field name="inherit_id" ref="base.view_users_tree"/>
+        <field name="arch" type="xml">
+            <field name="login" position="after">
+                <field name="res_user_access" optional="show"/>
+            </field>
+        </field>
+    </record>
+
+</odoo>

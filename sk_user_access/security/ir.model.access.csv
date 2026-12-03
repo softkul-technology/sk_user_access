@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_sk_user_access_user,sk.user.access.user,model_sk_user_access,base.group_user,1,0,0,0
+access_sk_user_access_system,sk.user.access.system,model_sk_user_access,base.group_system,1,1,1,1
+access_sk_user_type_user,sk.user.type.user,model_sk_user_type,base.group_user,1,0,0,0
+access_sk_user_type_system,sk.user.type.system,model_sk_user_type,base.group_system,1,1,1,1

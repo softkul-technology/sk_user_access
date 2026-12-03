@@ -1,0 +1,111 @@
+<section class="oe_container" style="padding: 24px 0;">
+    <div class="oe_row oe_spaced">
+        <div class="text-center">
+            <h1 style="color:#2E2466; font-weight:800; margin-bottom:6px;">SK User Roles Management</h1>
+            <h3 style="color:#5B557F; font-weight:400; margin-top:0;">
+                Bundle security groups into roles and give a user every access right in one click
+            </h3>
+            <p style="margin-top:12px;">
+                <span style="background:#EEEAFB; color:#4B3A9A; padding:4px 12px; border-radius:12px; font-weight:600; margin:2px; display:inline-block;">Odoo 19</span>
+                <span style="background:#E6F6F5; color:#0E7C7C; padding:4px 12px; border-radius:12px; font-weight:600; margin:2px; display:inline-block;">Community &amp; Enterprise</span>
+                <span style="background:#FFF3DC; color:#B56E00; padding:4px 12px; border-radius:12px; font-weight:600; margin:2px; display:inline-block;">LGPL-3</span>
+            </p>
+            <img src="banner.png" class="img-fluid" style="max-width:100%; border-radius:12px; margin-top:16px;" alt="SK User Roles Management"/>
+        </div>
+    </div>
+</section>
+
+<section class="oe_container" style="padding: 24px 0;">
+    <div class="oe_row oe_spaced">
+        <h2 style="color:#2E2466;">Overview</h2>
+        <p style="font-size:16px; line-height:1.6;">
+            Configuring the same set of access rights for every new employee is slow and error prone.
+            <b>SK User Roles Management</b> lets an administrator define a <b>User Role</b>
+            (for example <i>HR Manager</i> or <i>Finance Reviewer</i>) that contains any number of
+            Odoo security groups. Pick the role on the user form and all of its groups are applied at once.
+            When a role's groups change later, the change is pushed automatically to every user holding that role.
+        </p>
+    </div>
+</section>
+
+<section class="oe_container" style="padding: 24px 0;">
+    <div class="oe_row oe_spaced">
+        <h2 style="color:#2E2466;">Key Features</h2>
+        <div class="row">
+            <div class="col-md-6">
+                <ul style="font-size:15px; line-height:1.9;">
+                    <li><b>Reusable roles</b> made of any security groups from any installed module.</li>
+                    <li><b>One-click assignment</b> from the <i>User Role</i> field on the user form.</li>
+                    <li><b>Clean switch</b>: changing a user's role replaces the old role's groups with the new ones.</li>
+                    <li><b>Automatic sync</b>: adding or removing a group on a role updates all its users.</li>
+                </ul>
+            </div>
+            <div class="col-md-6">
+                <ul style="font-size:15px; line-height:1.9;">
+                    <li><b>Safe by design</b>: the user type (Internal / Portal / Public) is never touched.</li>
+                    <li><b>Role Types</b> to label roles, with nine ready-made types included.</li>
+                    <li><b>Unique roles</b>: one role per role type, enforced by a constraint.</li>
+                    <li><b>Admin only</b>: roles are managed by Settings administrators.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="oe_container" style="padding: 24px 0;">
+    <div class="oe_row oe_spaced">
+        <h2 style="color:#2E2466;">Configuration</h2>
+        <ol style="font-size:15px; line-height:1.9;">
+            <li>Go to <b>Settings &rarr; Users &amp; Companies &rarr; Role Types</b> and review or add role types
+                (Employee, Line Manager, Program Manager, HR Manager, HR Officer, Finance Manager,
+                Finance Reviewer, Asset Manager and Admin are created on installation).</li>
+            <li>Go to <b>Settings &rarr; Users &amp; Companies &rarr; Roles</b> and create a role:
+                choose a <i>User Access Type</i> and add the security <i>Groups</i> it should grant.</li>
+        </ol>
+    </div>
+</section>
+
+<section class="oe_container" style="padding: 24px 0;">
+    <div class="oe_row oe_spaced">
+        <h2 style="color:#2E2466;">Usage</h2>
+        <ol style="font-size:15px; line-height:1.9;">
+            <li>Open <b>Settings &rarr; Users &amp; Companies &rarr; Users</b> and open (or create) an internal user.</li>
+            <li>Select a value in the <b>User Role</b> field under the user's name, then save.</li>
+            <li>The role's groups are added to the user. If the user already had another role,
+                its functional groups are removed first.</li>
+            <li>To change what a role grants, edit its groups in <b>Roles</b>; every user with that
+                role is updated immediately.</li>
+        </ol>
+        <div style="background:#F3F1FB; border-left:4px solid #4B3A9A; padding:12px 16px; border-radius:6px; margin-top:12px;">
+            <b>Good to know:</b> a role must contain at least one group before it can be assigned to an
+            existing user. User-type groups and technical hidden groups cannot be added to a role
+            and are never removed from a user.
+        </div>
+    </div>
+</section>
+
+<section class="oe_container" style="padding: 24px 0;">
+    <div class="oe_row oe_spaced">
+        <h2 style="color:#2E2466;">Frequently Asked Questions</h2>
+        <h4>Can a user have multiple roles?</h4>
+        <p>No. A user holds one role at a time. Build a role that combines the groups you need,
+            or add extra groups manually on the user's Access Rights tab.</p>
+        <h4>Can roles be modified later?</h4>
+        <p>Yes. Adding or removing groups on a role is applied to all users holding that role.</p>
+        <h4>Does it work with custom modules?</h4>
+        <p>Yes. Any security group defined by any installed module, standard or custom, can be added to a role.</p>
+        <h4>What happens when I uninstall the module?</h4>
+        <p>Roles and role types are removed. Groups already given to users stay in place.</p>
+    </div>
+</section>
+
+<section class="oe_container" style="padding: 24px 0;">
+    <div class="oe_row oe_spaced text-center">
+        <h2 style="color:#2E2466;">Support</h2>
+        <p style="font-size:15px;">
+            Author: <b>Salman Malik</b><br/>
+            Email: <a href="mailto:salmanmalik9475@gmail.com">salmanmalik9475@gmail.com</a><br/>
+            Website: <a href="https://ntww.com" target="_blank">ntww.com</a>
+        </p>
+    </div>
+</section>
