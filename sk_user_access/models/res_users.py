@@ -3,8 +3,8 @@
 #
 #    Copyright (C) 2026-TODAY Salman Malik
 #
-#    Author: Salman Malik
-#    Email: salmanmalik9475@gmail.com
+#    Author: Softkul Technology
+#    Email: softkultechnology@gmail.com
 #
 #    This program is free software: you can redistribute it and/or modify
 #    it under the terms of the GNU Lesser General Public License (LGPL-3)

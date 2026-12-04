@@ -61,9 +61,9 @@ Credits
 Author
 ------
 
-* Salman Malik <salmanmalik9475@gmail.com>
+* Softkul Technology
 
 Maintainer
 ----------
 
-Salman Malik — https://ntww.com
+Softkul Technology

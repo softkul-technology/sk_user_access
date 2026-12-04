@@ -3,8 +3,8 @@
 #
 #    Copyright (C) 2026-TODAY Salman Malik
 #
-#    Author: Salman Malik
-#    Email: salmanmalik9475@gmail.com
+#    Author: Softkul Technology
+#    Email: softkultechnology@gmail.com
 #
 #    This program is free software: you can redistribute it and/or modify
 #    it under the terms of the GNU Lesser General Public License (LGPL-3)
@@ -34,9 +34,9 @@ assign that role to a user from the user form. All groups of the role are
 applied at once, and any change to a role's groups is pushed to every user
 holding that role.
     """,
-    'author': "Salman Malik",
-    'maintainer': "Salman Malik",
-    'support': "salmanmalik9475@gmail.com",
+    'author': "Softkul Technology",
+    'maintainer': "Softkul Technology",
+    'support': "softkultechnology@gmail.com",
     'website': "https://ntww.com",
     'license': 'LGPL-3',
     'depends': ['base', 'contacts'],
@@ -48,7 +48,7 @@ holding that role.
         'views/res_users_views.xml',
         'views/sk_user_access_menus.xml',
     ],
-    'images': ['static/description/banner.png'],
+    'images': ['static/description/cover.gif', 'static/description/banner.png'],
     'installable': True,
     'application': False,
     'auto_install': False,
