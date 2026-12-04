@@ -24,8 +24,8 @@
     'name': "SK User Roles Management",
     'version': '19.0.1.0.0',
     'category': 'Extra Tools',
-    'summary': "Bundle security groups into roles and assign all access "
-               "rights to a user in one click",
+    'summary': "Backend user access & role management: bundle security groups into "
+               "roles, assign access rights and permissions in one click, and auto-sync users",
     'description': """
 SK User Roles Management
 ========================
