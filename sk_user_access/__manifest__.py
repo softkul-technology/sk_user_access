@@ -21,7 +21,7 @@
 #
 ################################################################################
 {
-    'name': "SK User Roles Management",
+    'name': "User Roles Management",
     'version': '19.0.1.0.0',
     'category': 'Extra Tools',
     'summary': "Backend user access & role management: bundle security groups into "
